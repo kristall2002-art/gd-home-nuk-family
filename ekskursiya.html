@@ -1,0 +1,106 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Экскурсия по вашему сайту</title>
+<!-- Экскурсия голосом (KATE 24.12): страница только для ссылки клиенту, со страниц сайта на неё ссылок нет. Сайт открыт внутри во фреймах, звук один на всю экскурсию, поэтому смена страниц его не рвёт. -->
+<link rel="stylesheet" href="assets/fonts.css"><link rel="stylesheet" href="assets/libfx.css"><style>
+:root{--a:#2f6d4f;--d:#14222d;--safe:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:var(--d);font-family:'Inter',system-ui,sans-serif;color:#fff}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;-webkit-tap-highlight-color:transparent}
+#app{position:fixed;inset:0;display:flex;flex-direction:column}
+#st{position:relative;flex:1;min-height:0;background:#0d2433;overflow:hidden}
+#st>iframe{position:absolute;inset:0;width:100%;height:100%;border:0;opacity:0;visibility:hidden;transition:opacity .6s,visibility 0s .6s;background:#f4f6f8}
+#st>iframe.on{opacity:1;visibility:visible;transition:opacity .6s;z-index:1}
+#pn{flex:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:10px 16px calc(10px + var(--safe));background:var(--d);box-shadow:0 -10px 30px -12px rgba(0,0,0,.5);z-index:3}
+#pp{width:52px;height:52px;border-radius:50%;background:#fff;color:var(--d);display:grid;place-items:center}
+#pp svg{width:24px;height:24px}.pl .i1,.i2{display:none}.pl .i2{display:block}
+#tx{min-width:0}#nm{font-size:13px;opacity:.75;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#cp{font-size:15px;line-height:1.35;height:2.7em;overflow:hidden;display:flex;align-items:center}
+#op{font-size:14px;font-weight:600;color:#fff;text-decoration:none;padding:12px 14px;border:1px solid rgba(255,255,255,.35);border-radius:12px;white-space:nowrap}
+#sg{grid-column:1/-1;display:flex;gap:6px;margin:0 -2px}
+#sg button{flex:1 1 0;padding:9px 2px;min-width:0}#sg i{display:block;height:4px;border-radius:4px;background:rgba(255,255,255,.22);overflow:hidden}#sg b{display:block;height:100%;width:0;background:#fff;border-radius:4px}
+.cv{position:absolute;inset:0;z-index:5;display:flex;align-items:center;justify-content:center;padding:18px;background:rgba(10,24,34,.42);opacity:0;visibility:hidden;transition:opacity .4s,visibility 0s .4s}
+.cv.on{opacity:1;visibility:visible;transition:opacity .4s}
+.bx{width:min(440px,100%);padding:30px 26px 24px;border-radius:26px;text-align:center;background:rgba(16,34,48,.86);border:1px solid rgba(255,255,255,.28);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 30px 60px -14px rgba(0,0,0,.6)}
+.bx h1,.bx h2{font:800 27px/1.15 'Golos Text',system-ui,sans-serif;margin:0 0 10px;text-wrap:balance}.bx p{font-size:16px;line-height:1.45;margin:0 0 22px;opacity:.92}
+.go{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 34px;border-radius:999px;background:#fff;color:var(--d);font-size:19px;font-weight:700}.go svg{width:22px;height:22px}
+.go::after{border-radius:999px}.sk{display:block;width:fit-content;margin:16px auto 0;padding:8px 12px;color:#fff;font-size:15px;text-underline-offset:4px}
+#ph{position:absolute;z-index:4;right:6%;top:50%;width:min(300px,42vh);aspect-ratio:390/800;border:10px solid #0b0f13;border-radius:42px;background:#0b0f13;overflow:hidden;box-shadow:0 40px 80px -20px rgba(0,0,0,.7);transform:translate(130%,-50%);opacity:0;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .4s;pointer-events:none}
+#ph.on{transform:translate(0,-50%);opacity:1}#ph iframe{border:0;width:390px;height:800px;transform-origin:0 0;border-radius:32px}
+@media (min-width:861px){#pn{padding:10px max(24px,calc(50vw - 560px))}#cp{font-size:17px;height:1.6em}#pn{grid-template-columns:auto minmax(0,1fr) auto}}
+@media (max-width:560px){#pn{gap:2px 12px;padding:8px 12px calc(6px + var(--safe))}#op{padding:10px;font-size:13px}#cp{font-size:14px}.bx h1,.bx h2{font-size:24px}}
+@media (max-height:480px){.bx{padding:16px 20px}.bx p{margin-bottom:12px}}
+@media (prefers-reduced-motion:reduce){#st>iframe,#st>iframe.on,.cv,.cv.on,#ph{transition:none}}
+</style></head><body><div id="app"><div id="st">
+<div id="ph" aria-hidden="true"></div>
+<div class="cv on" id="c0"><div class="bx"><h1>Экскурсия по вашему сайту</h1><p>Юрий из агентства «Всети» расскажет о сайте, а страницы откроются сами. Включите звук — это <span id="dl"></span>.</p><button class="go lfx-pulse" id="go"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>Слушать</button><a class="sk" href="index.html">Посмотреть сайт самостоятельно</a></div></div>
+<div class="cv" id="c1"><div class="bx"><h2>Понравился сайт?</h2><p>Ответьте на наше письмо — поможем с запуском.</p><a class="go" href="index.html" style="text-decoration:none">Открыть сайт</a><button class="sk" id="ag" style="text-decoration:underline">Послушать ещё раз</button></div></div>
+</div><div id="pn"><button id="pp" aria-label="Слушать"><svg class="i1" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg><svg class="i2" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
+<div id="tx"><div id="nm"></div><div id="cp" aria-live="off"></div></div><a id="op" href="index.html">Открыть сайт</a><div id="sg"></div></div></div>
+<audio id="au" src="assets/ekskursiya.m4a?v=1224a" preload="metadata"></audio>
+<script>
+/* E.p — страницы: файл, название, начало в секундах; E.c — реплики: t, s — подпись, действия: go — прокрутить к блоку, hl — подсветить, q — раскрыть вопрос, foto — открыть снимок во весь экран, ph — телефон поверх компьютера, on — кнопка шума волн включена */
+var E={"p":[["index.html","Главная",0],["nomera.html","Номера",19.21],["foto.html","Фото",37.15],["usloviya.html","Условия",51.8],["kak-dobratsya.html","Как добраться",69.37]],"c":[{"t":0,"p":0,"s":"Здравствуйте! Я Юрий, веб-агентство «Всети»."},{"t":4.05,"p":0,"s":"Покажу ваш новый сайт."},{"t":5.85,"p":0,"s":"Перед вами море. Волны набегают на песок."},{"t":8.78,"p":0,"s":"Шум прибоя включается одной кнопкой.","hl":".snd","on":1},{"t":11.48,"p":0,"s":"Движение волн удерживает взгляд на первом экране.","on":1},{"t":14.34,"p":0,"s":"Гость ещё дома, а уже слышит волны. Ему хочется к вам.","on":1},{"t":19.21,"p":1,"s":"Теперь номера."},{"t":21.1,"p":1,"s":"Смотрите: проплывают рыбы и морская черепаха. Это точка внимания."},{"t":25.3,"p":1,"s":"У гостя всплывают свои воспоминания о море, и ваш дом он запомнит."},{"t":30.3,"p":1,"s":"Ниже номера с фото и описанием.","go":".s0","dy":0.06},{"t":32.68,"p":1,"s":"Выбрал номер и звонит. В телефоне кнопка всегда под пальцем.","hl":".mbar a[href^=tel]","ph":1},{"t":37.15,"p":2,"s":"Дальше фотографии."},{"t":39.27,"p":2,"s":"Они разложены по разделам.","go":"main>section:nth-of-type(2)","dy":0.02},{"t":41.1,"p":2,"s":"Каждая открывается во весь экран.","foto":3},{"t":43.31,"p":2,"s":"Гость заранее всё рассмотрел и не гадает, как там на самом деле.","foto":15},{"t":47.62,"p":2,"s":"Так появляется доверие. Когда всё видно, и решиться проще.","go":"main>section:nth-of-type(3)","dy":0.02},{"t":51.8,"p":3,"s":"Здесь ответы на частые вопросы."},{"t":54.28,"p":3,"s":"Страница снимает возражения ещё до звонка.","go":".sec.alt","dy":0.04},{"t":57.74,"p":3,"s":"Во сколько заезд?","q":"заезд"},{"t":59.13,"p":3,"s":"Где оставить машину?","q":"машин"},{"t":60.85,"p":3,"s":"Можно ли приехать с собакой?","q":"собак"},{"t":63.02,"p":3,"s":"Гость прочитал сам. Вам не нужно повторять одно и то же."},{"t":66.27,"p":3,"s":"И гость звонит уже за свободными датами.","go":".cta","dy":0.35,"hl":".cta .btn.ghost"},{"t":69.37,"p":4,"s":"И последнее — дорога. Это завершающий шаг на пути клиента."},{"t":75.02,"p":4,"s":"Адрес на виду. Маршрут в Яндекс Картах строится одной кнопкой.","go":".croute","dy":0.1,"hl":".croute .btn"},{"t":79.1,"p":4,"s":"Гость видит, что доехать просто, и мысленно уже едет к вам.","go":".mapwrap","dy":0.14},{"t":83.37,"p":4,"s":"Вот такой сайт. Вам понравился?","go":""},{"t":86.14,"p":4,"s":"Ответьте, пожалуйста, на наше письмо. Спасибо."}],"d":90.06,"len":"полторы минуты"};
+(function(){
+'use strict';
+var $=function(i){return document.getElementById(i)},au=$('au'),st=$('st'),cur=-1,ci=-1,F={},red=matchMedia('(prefers-reduced-motion:reduce)').matches,started=false,end=E.d;
+var CSS='html{scroll-behavior:auto!important}.eks{outline:3px solid #ffd166!important;outline-offset:4px;animation:eksp 1.5s ease-out infinite}.mbar .eks{outline-offset:-4px;border-radius:18px}@keyframes eksp{0%,100%{box-shadow:0 0 0 0 rgba(255,209,102,.75)}50%{box-shadow:0 0 0 14px rgba(255,209,102,0)}}@media (prefers-reduced-motion:reduce){.eks{animation:none}}';
+function dress(f){try{var d=f.contentDocument;if(!d||!d.head||d.getElementById('eks'))return;var s=d.createElement('style');s.id='eks';s.textContent=CSS;d.head.appendChild(s)}catch(e){}}
+function frame(k){   /* страница k заранее, невидимой; если клиент внутри ушёл по ссылке — открываем её заново */
+  var f=F[k];
+  if(f&&f.ok){try{if(f.contentWindow.location.pathname.split('/').pop()!==E.p[k][0]){f.ok=false;f.contentWindow.location.replace(E.p[k][0])}}catch(e){}}
+  if(!f){f=F[k]=document.createElement('iframe');f.title=E.p[k][1];f.allow='autoplay';f.addEventListener('load',function(){f.ok=true;dress(f);if(f.cb){var c=f.cb;f.cb=null;c()}});f.src=E.p[k][0];st.insertBefore(f,$('ph'))}
+  return f}
+function show(k){
+  cur=k;var f=frame(k),done=false;
+  function on(){if(done||cur!==k)return;done=true;
+    Object.keys(F).forEach(function(j){j=+j;if(j!==k){var o=F[j];o.classList.remove('on');if(j!==k+1)setTimeout(function(){if(cur!==j&&F[j]===o){o.remove();delete F[j]}},800)}});
+    f.classList.add('on');clean(f);act(true)}
+  if(f.ok)on();else{f.cb=on;setTimeout(on,5000)}
+  $('nm').textContent=(k+1)+' из '+E.p.length+' · '+E.p[k][1]}
+function win(){var f=F[cur];return f&&f.ok?f.contentWindow:null}
+function clean(f){try{var w=f.contentWindow,d=w.document,b=d.querySelector('.lbx.on .lx');if(b)b.click();un(d);w.scrollTo(0,0)}catch(e){}}
+function un(d){d.querySelectorAll('.eks').forEach(function(x){x.classList.remove('eks')});var s=d.querySelector('.snd.eon');if(s)s.classList.remove('on','eon')}
+function vis(d,s){return [].slice.call(d.querySelectorAll(s)).filter(function(x){return x.getClientRects().length})[0]}
+function roll(w,y){   /* плавная прокрутка; новая отменяет прежнюю */
+  y=Math.max(0,Math.min(y,w.document.documentElement.scrollHeight-w.innerHeight));var y0=w.scrollY,t0=performance.now(),id=w.__eks=(w.__eks||0)+1,T=Math.min(1600,700+Math.abs(y-y0)*.6);
+  if(red||document.hidden)return w.scrollTo(0,y);
+  function stp(n){if(w.__eks!==id)return;var p=Math.min(1,Math.max(0,(n-t0)/T)),e=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;w.scrollTo(0,y0+(y-y0)*e);if(p<1)requestAnimationFrame(stp)}
+  requestAnimationFrame(stp)}
+function doit(c){
+  var w=win();$('ph').classList.toggle('on',!!c.ph&&innerWidth>860);if(!w)return;
+  var d=w.document,x;un(d);
+  if(c.foto===undefined){x=d.querySelector('.lbx.on .lx');if(x)x.click()}
+  if(c.q){var all=[].slice.call(d.querySelectorAll('details.acc'));x=all.filter(function(a){return new RegExp(c.q,'i').test(a.querySelector('summary').textContent)})[0];
+    if(x){all.forEach(function(a){a.open=a===x});x.classList.add('eks');roll(w,w.scrollY+x.getBoundingClientRect().top-w.innerHeight*.32)}}
+  if(c.go!==undefined){x=c.go&&vis(d,c.go);roll(w,x?w.scrollY+x.getBoundingClientRect().top-(c.dy||0)*w.innerHeight:0)}
+  if(c.hl){x=vis(d,c.hl);if(x)x.classList.add('eks')}
+  if(c.on){x=d.querySelector('.snd');if(x)x.classList.add('on','eon')}
+  if(c.foto!==undefined){x=d.querySelectorAll('.gal img')[c.foto];if(x)x.click()}}
+function act(again){   /* выполнить реплики, до которых дошёл звук; again — заново для показанной страницы */
+  var t=au.currentTime,i,n=-1;for(i=0;i<E.c.length;i++)if(E.c[i].t<=t+.02)n=i;
+  if(again)ci=-1;if(n===ci||n<0)return;
+  var c=E.c[n];if(c.p!==cur)return;
+  ci=n;$('cp').textContent=c.s;doit(c)}
+function phone(){if(innerWidth<=860||$('ph').firstChild)return;var f=document.createElement('iframe'),k=E.c.filter(function(c){return c.ph})[0];if(!k)return;f.tabIndex=-1;
+  f.addEventListener('load',function(){dress(f);var d=f.contentDocument,x=d.querySelector('.mbar a[href^=tel]');if(x)x.classList.add('eks');var s=d.querySelector('.s0');f.contentWindow.scrollTo(0,s?s.offsetTop-40:0)});
+  f.src=E.p[k.p][0];$('ph').appendChild(f);f.style.transform='scale('+$('ph').clientWidth/390+')'}
+function tick(){
+  var t=au.currentTime,k=0,i;for(i=0;i<E.p.length;i++)if(E.p[i][2]<=t+.02)k=i;
+  if(k!==cur)show(k);else act();
+  if(k+1<E.p.length&&E.p[k+1][2]-t<9&&!F[k+1]&&started)frame(k+1);
+  if(k===(E.c.filter(function(c){return c.ph})[0]||{}).p)phone();
+  for(i=0;i<E.p.length;i++){var a=E.p[i][2],b=i+1<E.p.length?E.p[i+1][2]:end;bars[i].style.width=Math.max(0,Math.min(1,(t-a)/(b-a)))*100+'%'}}
+function play(){started=true;$('c0').classList.remove('on');$('c1').classList.remove('on');
+  var w=win();try{if(w&&w.location.pathname.split('/').pop()!==E.p[cur][0])show(cur)}catch(e){}
+  var p=au.play();if(p&&p.catch)p.catch(function(){if(au.error)bad()})}
+function bad(){$('cp').textContent='Звук не загрузился. Проверьте интернет и нажмите ещё раз.'}
+function seek(k){$('c1').classList.remove('on');au.currentTime=E.p[k][2];if(k===cur)show(k);if(au.paused)play();tick()}
+var bars=E.p.map(function(p,k){var b=document.createElement('button');b.setAttribute('aria-label',p[1]);b.title=p[1];b.innerHTML='<i><b></b></i>';b.onclick=function(){seek(k)};$('sg').appendChild(b);return b.querySelector('b')});
+$('go').onclick=play;$('ag').onclick=function(){seek(0)};
+$('pp').onclick=function(){if(au.error){au.load()}if(au.ended)seek(0);else if(au.paused)play();else au.pause()};
+au.addEventListener('play',function(){$('pp').classList.add('pl');$('pp').setAttribute('aria-label','Пауза')});
+au.addEventListener('pause',function(){$('pp').classList.remove('pl');$('pp').setAttribute('aria-label','Слушать')});
+au.addEventListener('ended',function(){$('c1').classList.add('on')});au.addEventListener('error',function(){if(started)bad()});
+au.addEventListener('timeupdate',tick);(function loop(){if(!au.paused)tick();requestAnimationFrame(loop)})();
+document.addEventListener('keydown',function(e){if(e.code==='Space'&&e.target.tagName!=='BUTTON'&&e.target.tagName!=='A'){e.preventDefault();$('pp').click()}});
+$('dl').textContent=E.len;$('cp').textContent='Нажмите «Слушать»';show(0);
+})();
+</script></body></html>
