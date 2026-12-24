@@ -33,7 +33,7 @@
 .bgh .bgx>div{position:absolute;pointer-events:none}.bgh .cover{inset:0}.bgh .right{top:0;bottom:0;right:0;width:min(62%,900px)}
 .bgh .ov{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(6,20,32,.32),rgba(6,20,32,0) 26%)}
 .bgh .fin{position:relative;z-index:2;width:100%;padding:130px 0 64px}
-.bgh.lt .gl{background-color:rgba(20,40,60,.30)}
+.bgh.lt .gl{background-color:rgba(20,40,60,.55)}
 /* зонтики (фон 30) с морем (фон 22) и песком */
 .sea30{background:linear-gradient(180deg,#fff6e6,#fdeccf 55%)}
 .sea30 .waves{left:0;right:0;bottom:11%;height:44%}
