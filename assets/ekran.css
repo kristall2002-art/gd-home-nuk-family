@@ -5,6 +5,10 @@
 .ovh .hdr .logo small{color:inherit;opacity:.9}
 .ovh .hdr.open,.ovh .hdr.open .nav{background:rgba(14,24,34,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .ovh .hdr .hbtn{text-shadow:none}
+/* 24.12 (KATE): название в шапке читается на любом фоне — целиком цветом шапки, без цвета темы; на светлых фонах (.lt: пляж, зонтики) шапка тёмная */
+.ovh .hdr .logo b i{color:inherit}
+.ovh:has(.bgh.lt) .hdr:not(.open){color:#14283a;text-shadow:0 1px 2px rgba(255,255,255,.55)}
+.ovh:has(.bgh.lt) .bgh.lt .ov{background:none}
 /* плашка */
 .gl{position:relative;width:min(520px,100%);padding:clamp(18px,2.2vw,28px);border-radius:26px;color:#fff;text-align:left;
   background-color:rgba(14,34,50,.24);background-image:linear-gradient(135deg,rgba(255,255,255,.3),rgba(255,255,255,0) 38%,rgba(255,255,255,.07) 70%,rgba(255,255,255,.18));
