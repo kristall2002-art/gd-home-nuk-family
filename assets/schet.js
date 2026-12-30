@@ -15,8 +15,9 @@
       var a = e.target.closest('a[href]'), h = a ? a.href : '';
       if (/^tel:/.test(h)) act('call', 1);
       else if (/\/\/wa\.me\//.test(h)) act('whatsapp', 1);
-      else if (/autoportye\.ru/.test(h)) act('book', 1);
+      else if (/autoportye\.ru|bronirui\.online/.test(h)) act('book', 1);
       else if (/yandex\.ru\/maps/.test(h)) act('route', 1);
+      else if (/\/\/t\.me\/(\+|%2B)?\d/.test(h)) act('telegram', 1);
       else if (/\/\/(vk\.(ru|com)|t\.me|max\.ru)\//.test(h)) act('social', 1);
       else if (e.target.closest('[data-a=rec]')) act('contact');
       else if (e.target.closest('.snd')) act('sound');
